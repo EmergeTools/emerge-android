@@ -58,7 +58,7 @@ dependencies {
 ```
 
 Latest
-version: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots)
+version: [![Maven Central](https://img.shields.io/maven-central/v/com.emergetools.snapshots/snapshots)](https://central.sonatype.com/artifact/com.emergetools.snapshots/snapshots)
 
 ### Run preflight check
 
@@ -132,8 +132,8 @@ the [full documentation](https://docs.emergetools.com/docs/android-snapshots-v1)
 
 | Artifact                                      | Description                    | Latest                                                                                                                                                                                                                   | Min SDK |
 |-----------------------------------------------|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| `com.emergetools.snapshots:snapshots`         | Snapshot testing library       | [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots)                 | 23      |
-| `com.emergetools.snapshots:snapshots-runtime` | Snapshots runtime dependencies | [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots-runtime/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.emergetools.snapshots/snapshots-runtime) | 23      |
+| `com.emergetools.snapshots:snapshots`         | Snapshot testing library       | [![Maven Central](https://img.shields.io/maven-central/v/com.emergetools.snapshots/snapshots)](https://central.sonatype.com/artifact/com.emergetools.snapshots/snapshots)                 | 23      |
+| `com.emergetools.snapshots:snapshots-runtime` | Snapshots runtime dependencies | [![Maven Central](https://img.shields.io/maven-central/v/com.emergetools.snapshots/snapshots-runtime)](https://central.sonatype.com/artifact/com.emergetools.snapshots/snapshots-runtime) | 23      |
 
 ## Releasing
 
